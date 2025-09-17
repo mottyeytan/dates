@@ -1,0 +1,19 @@
+{
+  "name": "hebrew-dates-generator",
+  "version": "1.0.0",
+  "description": "Generate Hebrew and Gregorian dates for the last 3 months and export to CSV",
+  "main": "dates-generator.js",
+  "scripts": {
+    "start": "node dates-generator.js",
+    "airtable": "node airtable-hebrew-dates.js",
+    "test": "node test-hebrew-conversion.js",
+    "install-deps": "npm install"
+  },
+  "dependencies": {
+    "airtable": "^0.12.2",
+    "csv-writer": "^1.6.0",
+    "hebcal": "^2.3.2"
+  },
+  "author": "",
+  "license": "MIT"
+}
